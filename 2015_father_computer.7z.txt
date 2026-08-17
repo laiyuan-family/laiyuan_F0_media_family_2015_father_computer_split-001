@@ -1,0 +1,73 @@
+
+7-Zip (z) 26.02 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-06-25
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:231588, ASM
+
+Scanning the drive for archives:
+1 file, 20971520 bytes (20 MiB)
+
+Listing archive: /mnt/da0s1/tmp/zip_gh/2015_father_computer.7z.001
+
+--
+Path = /mnt/da0s1/tmp/zip_gh/2015_father_computer.7z.001
+Type = Split
+Physical Size = 20971520
+Volumes = 4
+Total Physical Size = 64182956
+----
+Path = 2015_father_computer.7z
+Size = 64182956
+--
+Path = 2015_father_computer.7z
+Type = 7z
+Physical Size = 64182956
+Headers Size = 1075
+Method = LZMA2:25
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-08-13 08:22:56 D....            0            0  2015_father_computer
+2025-07-23 08:06:47 ....A        69382     64181881  2015_father_computer/001mPoxnzy6UilGBNOG62&690.jpg
+2025-07-23 08:07:25 ....A       126417               2015_father_computer/1.png
+2025-07-23 08:07:25 ....A       183385               2015_father_computer/111.png
+2025-07-23 08:07:25 ....A       136824               2015_father_computer/12.png
+2025-07-23 08:11:51 ....A      2833810               2015_father_computer/20150225_232437.jpg
+2025-07-23 08:11:53 ....A      2933468               2015_father_computer/20150225_232454.jpg
+2025-07-23 08:11:54 ....A      2770053               2015_father_computer/20150225_232635.jpg
+2025-07-22 03:13:47 ....A       304313               2015_father_computer/20151225_102612.jpg
+2025-07-22 03:13:47 ....A       327000               2015_father_computer/20151225_102617.jpg
+2025-07-22 03:13:44 ....A      1345026               2015_father_computer/20151225_104803.jpg
+2013-10-08 05:04:30 ....A      5013504               2015_father_computer/DSC03672.JPG
+2025-07-22 03:12:13 ....A        68586               2015_father_computer/EB4E52567B7F1F31A48407F4CD1828DA.jpg
+2025-07-22 03:12:18 ....A        88656               2015_father_computer/HEU]Z$IMZPWB0%5XD}DG]25.png
+2025-07-22 03:12:19 ....A        78576               2015_father_computer/H_$QK2G05[OBU)(E]YR9)FB.jpg
+2025-07-22 03:13:53 ....A      1159813               2015_father_computer/IMG20151221135513.jpg
+2025-07-22 03:12:20 ....A        75195               2015_father_computer/J%ME}GW7I)EW0FNSLRQR$9F.jpg
+2025-07-22 03:12:22 ....A        92201               2015_father_computer/LOV)WYN9@]Z%7J7%[VG48QM.jpg
+2025-07-22 03:12:23 ....A        52140               2015_father_computer/M[3O2R6AG2KJOY_$3CX_GF2.jpg
+2025-07-22 03:12:24 ....A        78053               2015_father_computer/NI4}DFNT0EJ61J3ED7RT4Z0.jpg
+2025-07-23 08:11:37 ....A      5172736               2015_father_computer/P1040573.JPG
+2025-07-23 08:11:40 ....A      4542759               2015_father_computer/P1040574.JPG
+2025-07-23 08:08:30 ....A       137849               2015_father_computer/QQ圖片20150420085520.jpg
+2025-07-23 08:08:30 ....A       134511               2015_father_computer/QQ圖片20150420085532.jpg
+2025-07-23 08:08:30 ....A       107769               2015_father_computer/QQ圖片20150420085542.jpg
+2025-07-23 08:08:31 ....A      1612849               2015_father_computer/QQ圖片20150422210802.jpg
+2025-07-22 03:12:28 ....A       112867               2015_father_computer/SO1ZV3U6(JUAC4B4]0LSW7D.jpg
+2025-07-22 03:12:29 ....A        46777               2015_father_computer/V$AJFJP}Y%6(88(V$DZMMCV.jpg
+2025-07-23 08:08:48 ....A     17492016               2015_father_computer/VID-20150817-WA0000.mp4
+2025-07-23 08:08:58 ....A     17478292               2015_father_computer/VID-20150817-WA0001.mp4
+2025-07-22 03:12:30 ....A       154954               2015_father_computer/VKI}{_WO(PX3[Q]JGVJ5BES.jpg
+2025-07-22 03:12:33 ....A        85764               2015_father_computer/Z_@5SK5UK(2C9OLN8O9WQA2.jpg
+2025-07-23 05:11:12 ....A        10211               2015_father_computer/psb (1).jpg
+2025-07-22 03:13:53 ....A       446693               2015_father_computer/psb.jpg
+2025-07-23 08:08:14 ....A        93882               2015_father_computer/大排檔.jpg
+------------------- ----- ------------ ------------  ------------------------
+2026-08-13 08:22:56           65366331     64181881  34 files, 1 folders
+
+------------------- ----- ------------ ------------  ------------------------
+2026-08-13 08:22:56           65366331     64181881  34 files, 1 folders
+
+Archives: 1
+Volumes: 4
+Total archives size: 64182956
